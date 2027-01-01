@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/yedu-code/dsa/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yedu-code/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/yedu-code/dsa/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/yedu-code/dsa/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/yedu-code/dsa/tree/master/0496-next-greater-element-i) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/yedu-code/dsa/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/yedu-code/dsa/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
 | [0496-next-greater-element-i](https://github.com/yedu-code/dsa/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
@@ -72,4 +74,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yedu-code/dsa/tree/master/0020-valid-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
