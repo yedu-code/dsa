@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/yedu-code/dsa/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yedu-code/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/yedu-code/dsa/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/yedu-code/dsa/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/yedu-code/dsa/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/yedu-code/dsa/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/yedu-code/dsa/tree/master/0485-max-consecutive-ones) |
@@ -96,4 +97,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/yedu-code/dsa/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/yedu-code/dsa/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
